@@ -1,0 +1,41 @@
+# أخبار اللانجر. هذا الملف يتغير على GitHub وكل اللاعبين يشوفون الجديد أول ما يفتحون اللانجر.
+# Each piece of news starts with ==   and every line is:  English | عربي
+#   == label | label in Arabic | date | picture
+#   short title          (cards and list)
+#   big title
+#   > one line under the big title on the HOME page
+#   - up to three points
+# Pictures: controller, lobby, port, beach, night (inside the launcher), or a file you put next to this one, like party.jpg
+# The newest is on top. The first three are also on the HOME page.
+
+== UPDATE 1.5.0 | تحديث 1.5.0 | 24 DEC 2026 | controller
+CONTROLLER SUPPORT | دعم الكنترولر
+PLAY WITH A CONTROLLER | العب بالكنترولر
+> Every button can be changed in the settings | تقدر تغيّر كل الأزرار من الإعدادات
+- Play every match and menu with a controller | كل المباريات والقوائم تشتغل بالكنترولر
+- Change any button in the settings | غيّر أي زر من الإعدادات
+- Xbox and PlayStation button names | أسماء أزرار إكس بوكس وبلايستيشن
+
+== NEW MAP | ساحة جديدة | 24 DEC 2026 | port
+CARGO PORT | ساحة الميناء
+FIGHT IN THE CARGO PORT | المواجهة في الميناء
+> Containers you can walk into | حاويات تقدر تدخل داخلها
+- Containers you can walk into | حاويات تقدر تدخل داخلها
+- Good cover on every side | سواتر في كل صوب
+- For teams and free for all | للفرق وللكل ضد الكل
+
+== NEW MAP | ساحة جديدة | 24 DEC 2026 | beach
+BAHRAIN BEACH | شاطئ البحرين
+BAHRAIN BEACH AT NIGHT | شاطئ البحرين بالليل
+> Palms, huts and a dhow by the sea | نخيل وعرشان وبانوش على البحر
+- The beach map was built again from the start | الساحة انبنت من جديد من الصفر
+- Palms, huts and a dhow by the sea | نخيل وعرشان وبانوش على البحر
+- City lights across the water | أنوار المدينة على البحر
+
+== UPDATE 1.4.0 | تحديث 1.4.0 | 24 DEC 2026 | lobby
+NEW LOBBY AND CHARACTERS | لوبي وشخصيات جديدة
+NEW LOBBY AND CHARACTERS | لوبي وشخصيات جديدة
+> Four new characters | أربع شخصيات جديدة
+- Four new characters with their own page | أربع شخصيات جديدة ولها صفحة خاصة
+- Friend requests and a new friends page | طلبات صداقة وصفحة أصدقاء جديدة
+- Free for all, 2 to 16 players | الكل ضد الكل، من 2 إلى 16 لاعب
