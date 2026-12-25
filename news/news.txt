@@ -8,6 +8,14 @@
 # Pictures: controller, lobby, port, beach, night (inside the launcher), or a file you put next to this one, like party.jpg
 # The newest is on top. The first three are also on the HOME page.
 
+== UPDATE 1.6.0 | تحديث 1.6.0 | 25 DEC 2026 | lobby
+YOUR ACCOUNT EVERYWHERE | حسابك معك في كل مكان
+YOUR ACCOUNT STAYS WITH YOU | حسابك ما يضيع
+> Your coins and characters on the phone and the PC | عملاتك وشخصياتك في الهاتف والكمبيوتر
+- Sign in with your e-mail and keep everything | سجّل دخولك ببريدك ويبقى كل شي محفوظ
+- New sign in screens and a new game picture | شاشات دخول جديدة وصورة جديدة للعبة
+- Cleaner picture on the phone | الصورة أنظف في الهاتف
+
 == UPDATE 1.5.0 | تحديث 1.5.0 | 24 DEC 2026 | controller
 CONTROLLER SUPPORT | دعم الكنترولر
 PLAY WITH A CONTROLLER | العب بالكنترولر
